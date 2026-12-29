@@ -1,0 +1,77 @@
+{
+ "collected_at": "2026-12-29T19:40:49+00:00",
+ "sources": {
+  "GamesIndustry.biz": {
+   "items": 100,
+   "error": null
+  },
+  "Game Developer": {
+   "items": 50,
+   "error": null
+  },
+  "Steamworks": {
+   "items": 10,
+   "error": null
+  },
+  "GameDev DOU": {
+   "items": 10,
+   "error": null
+  },
+  "PocketGamer.biz": {
+   "items": 50,
+   "error": null
+  },
+  "GamesBeat": {
+   "items": 10,
+   "error": null
+  },
+  "Game World Observer": {
+   "items": 100,
+   "error": null
+  },
+  "GameDiscoverCo": {
+   "items": 20,
+   "error": null
+  },
+  "Game File": {
+   "items": 20,
+   "error": null
+  },
+  "Naavik": {
+   "items": 10,
+   "error": null
+  },
+  "Mobilegamer.biz": {
+   "items": 10,
+   "error": null
+  },
+  "Aftermath": {
+   "items": 15,
+   "error": null
+  },
+  "How To Market A Game": {
+   "items": 10,
+   "error": null
+  },
+  "GameFromScratch": {
+   "items": 10,
+   "error": null
+  },
+  "Unreal Engine": {
+   "items": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "Godot Engine": {
+   "items": 15,
+   "error": null
+  },
+  "80 Level": {
+   "items": 18,
+   "error": null
+  },
+  "Xbox Wire": {
+   "items": 10,
+   "error": null
+  }
+ }
+}

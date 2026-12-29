@@ -42,7 +42,7 @@ h1,h2{font-family:Unbounded,Onest,system-ui,sans-serif;text-wrap:balance;overflo
 article{padding:2.75rem 0;border-bottom:1px solid var(--line);scroll-margin-top:1rem}
 article h2{font-size:clamp(1.2rem,3.4vw,1.5rem);line-height:1.32;font-weight:500;margin-bottom:1rem}
 article>img{display:none}
-@media (min-width:60rem){article{display:grid;grid-template-columns:15rem minmax(0,46rem);gap:3rem}article>img{display:block;width:100%;height:auto;border-radius:12px;position:sticky;top:1.5rem}}
+@media (min-width:60rem){article{display:grid;grid-template-columns:20rem minmax(0,1fr);gap:3rem}article>img{display:block;width:100%;height:auto;border-radius:12px;position:sticky;top:1.5rem}}
 article p{margin:0}
 .tag{color:var(--soft);font-weight:500;margin-bottom:.4rem!important}
 h3{font:700 1.0625rem/1.4 Onest,sans-serif;margin:1.25rem 0 .2rem}

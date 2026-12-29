@@ -20,13 +20,18 @@ UI = {
            "source": "Джерело", "also": "Також писали", "prev": "Попередній випуск", "toc": "У цьому випуску", "langs": "Мова сайту",
            "about": "Головні новини геймдеву за тиждень: що сталося, звідки ноги ростуть і що це змінює.",
            "when": "Новий випуск щовівторка.",
-           "made": "Тексти готує ШІ-редактор за матеріалами видань. Першоджерело є під кожною новиною."},
+           "made": "Тексти готує ШІ-редактор за матеріалами видань, картинки теж намальовані ШІ. Першоджерело є під кожною новиною."},
     "en": {"name": "Tuesday Patch", "issues": "All issues", "for": "Issue for", "context": "Context", "impact": "What it changes",
            "source": "Source", "also": "Also covered by", "prev": "Previous issue", "toc": "In this issue", "langs": "Site language",
            "about": "The week's main game development news: what happened, how we got here and what it changes.",
            "when": "A new issue every Tuesday.",
-           "made": "Texts are written by an AI editor based on published reporting. The original source is linked under every story."},
+           "made": "Texts are written by an AI editor based on published reporting, and the pictures are AI-made too. The original source is linked under every story."},
 }
+
+
+def pic(i):
+    """A drawn picture if there is one, otherwise a simple icon of that name."""
+    return next((f"{i.get('art')}{x}" for x in (".jpg", ".svg") if (ART / f"{i.get('art')}{x}").exists()), None)
 
 
 def human(iso, lang="uk", year=True):
@@ -78,14 +83,14 @@ def check(d):
                 errs.append(f"item {n}: {lang} brief is longer than 90 characters")
             if len(t.get("news", "")) < 120:
                 errs.append(f"item {n}: {lang} news is too short to be more than a headline")
-        if not (ART / f"{i.get('art')}.svg").exists():
-            errs.append(f"item {n}: no picture assets/art/{i.get('art')}.svg")
+        if not pic(i):
+            errs.append(f"item {n}: no picture assets/art/{i.get('art')}.jpg or .svg")
         if not re.match(r"https?://\S+$", i.get("source", {}).get("url", "")) or not i["source"].get("name"):
             errs.append(f"item {n}: bad source")
     return errs
 
 
-def page(lang, path, title, desc, body):
+def page(lang, path, title, desc, body, image=None):
     """path is the page's address inside its language, for example '2026-12-29/'."""
     t = UI[lang]
     here = ("en/" if lang == "en" else "") + path
@@ -104,6 +109,7 @@ def page(lang, path, title, desc, body):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="article">
+{f'<meta property="og:image" content="{e(full)}/art/{image}"><meta name="twitter:card" content="summary_large_image">' if image else ""}
 <meta property="og:url" content="{e(full)}/{here}">
 <link rel="alternate" hreflang="uk" href="{e(full)}/{path}">
 <link rel="alternate" hreflang="en" href="{e(full)}/en/{path}">
@@ -127,7 +133,7 @@ def page(lang, path, title, desc, body):
 
 
 def card(n, i, root):
-    return f"""<li><a href="#n{n}"><img src="{root}art/{i['art']}.svg" alt="" width="320" height="200">
+    return f"""<li><a href="#n{n}"><img src="{root}art/{pic(i)}" alt="" width="960" height="600">
 <span><strong>{e(i['title'])}</strong><em>{e(i['brief'])}</em></span></a></li>"""
 
 
@@ -136,7 +142,7 @@ def story(n, i, lang, root):
     also = f'<span class="also">{t["also"]}: {e(", ".join(i["also"]))}</span>' if i.get("also") else ""
     note = " (in Ukrainian)" if lang == "en" and i["source"].get("lang") == "uk" else ""
     return f"""<article id="n{n}">
-<img src="{root}art/{i['art']}.svg" alt="" width="320" height="200" loading="lazy">
+<img src="{root}art/{pic(i)}" alt="" width="960" height="600" loading="lazy">
 <div>
 <p class="tag">{e(i['tag'])}</p>
 <h2>{e(i['title'])}</h2>
@@ -194,7 +200,7 @@ def main():
             older = ds[n + 1] if n + 1 < len(ds) else None
             x = tr(d, lang)
             for path in [f"{d['date']}/"] + ([""] if n == 0 else []):
-                write(lang, path, page(lang, path, f"{x['title']} | {t['name']}", x["intro"], issue(d, older, lang, path)))
+                write(lang, path, page(lang, path, f"{x['title']} | {t['name']}", x["intro"], issue(d, older, lang, path), pic(d["items"][0])))
         rows = "\n".join(
             f'<li><a href="../{d["date"]}/"><span>{human(d["date"], lang)}</span><strong>{e(tr(d, lang)["title"])}</strong>'
             f'<em>{count(len(d["items"]), lang)}</em></a></li>' for d in ds)

@@ -10,7 +10,9 @@
  },
  "items": [
   {
-   "art": "court",
+   "art": "2026-12-29-roblox",
+   "scene": "a polished judge's gavel striking a round block, beside it a small toy figure built of colourful plastic cubes standing under a glowing protective glass dome",
+   "bg": "deep electric blue and violet gradient",
    "tag": "Регулювання",
    "title": "Roblox заплатить Техасу 75 мільйонів, а на черзі позов від федералів",
    "brief": "75 мільйонів Техасу, позов від FTC і нові правила для чатів.",
@@ -35,7 +37,9 @@
    ]
   },
   {
-   "art": "event-off",
+   "art": "2026-12-29-next-fest",
+   "scene": "a miniature festival stage with tiny arcade machines and string lights, closed off in front by a glossy red and white barrier gate, lights switched off",
+   "bg": "warm coral and magenta gradient",
    "tag": "Steam",
    "title": "Замінити скасований Next Fest своїм фестивалем демок не вийде",
    "brief": "Valve не прийматиме сторонні фестивалі демоверсій замість лютневого.",
@@ -60,7 +64,9 @@
    ]
   },
   {
-   "art": "robot-boss",
+   "art": "2026-12-29-paradox",
+   "scene": "a sleek glossy white robot in a suit jacket and yellow tie sitting at a huge executive desk, pointing forward, empty office chair in front of the desk",
+   "bg": "deep electric blue and purple gradient",
    "tag": "ШІ",
    "title": "У Paradox працівникам сказали, що відмовитися від ШІ вже не вийде",
    "brief": "Керівництво назвало ШІ напрямом компанії, а не особистим вибором.",
@@ -84,7 +90,9 @@
    ]
   },
   {
-   "art": "blocked",
+   "art": "2026-12-29-metro",
+   "scene": "a post-apocalyptic gas mask with softly glowing amber lenses resting on a stack of paper folders wrapped in heavy steel chains with a padlock",
+   "bg": "dark teal and moody green gradient",
    "tag": "Україна",
    "title": "Росія оголосила авторів Metro «небажаною організацією»",
    "brief": "4A Games потрапила до реєстру слідом за авторами S.T.A.L.K.E.R.",
@@ -107,7 +115,9 @@
    "also": []
   },
   {
-   "art": "chart",
+   "art": "2026-12-29-numbers",
+   "scene": "five tall glossy glass columns rising in height like a bar chart, filled with glowing gold coins, a game controller resting on top of the tallest column",
+   "bg": "rich amber and orange gradient",
    "tag": "Ринок",
    "title": "2026-й у цифрах: 217 мільярдів доларів і GTA VI всюди, крім Японії",
    "brief": "Скільки гравці витратили за рік і хто забрав найбільше.",
@@ -131,7 +141,9 @@
    ]
   },
   {
-   "art": "layoffs",
+   "art": "2026-12-29-layoffs",
+   "scene": "an empty office desk in the evening, a cardboard box with a small potted plant, a desk lamp and a game controller inside, an empty chair turned away",
+   "bg": "soft dusky lavender and indigo gradient",
    "tag": "Робота",
    "title": "За рік індустрія втратила майже 14 тисяч робочих місць",
    "brief": "13 924 звільнення за 2026 рік і похмурий прогноз на наступний.",
@@ -153,7 +165,9 @@
    "also": []
   },
   {
-   "art": "clone",
+   "art": "2026-12-29-clone",
+   "scene": "two identical small toy rockets side by side on launch pads, the left one solid and handmade from cardboard and wood, the right one a glowing translucent holographic copy",
+   "bg": "vivid cyan and deep blue gradient",
    "tag": "Інді",
    "title": "Стример xQc пограв у демку, а потім попросив ШІ зробити таку саму гру",
    "brief": "Соло-розробник ще не встиг випустити гру, а її вже повторили на стримі.",
@@ -175,7 +189,9 @@
    "also": []
   },
   {
-   "art": "console-money",
+   "art": "2026-12-29-sony",
+   "scene": "a glossy white game controller lying on a round pedestal in front of a massive steel bank vault door, slightly open with golden light and gold coins glowing inside",
+   "bg": "deep royal blue gradient",
    "tag": "Консолі",
    "title": "Sony не мусить ділитися поверненими митами з покупцями PS5",
    "brief": "Суд став на бік компанії, а PS5 так і не подешевшала.",
@@ -200,7 +216,9 @@
    ]
   },
   {
-   "art": "shares",
+   "art": "2026-12-29-unity",
+   "scene": "a large glossy black cube split into segments, one glowing golden segment sliding out of the cube, a few gold coins floating around",
+   "bg": "hot pink and violet gradient",
    "tag": "Рушії",
    "title": "Найбільший акціонер Unity продав акцій на 207 мільйонів доларів",
    "brief": "Silver Lake продав чотири мільйони акцій, але великий пакет залишив.",
@@ -224,7 +242,9 @@
    ]
   },
   {
-   "art": "open-code",
+   "art": "2026-12-29-open-code",
+   "scene": "an open wooden treasure chest with glowing light pouring out, inside a game cartridge, small gears and colourful 3D blocks floating upwards",
+   "bg": "fresh mint and teal gradient",
    "tag": "Відкритий код",
    "title": "Гра не злетіла, тож її код віддали всім охочим",
    "brief": "Код і асети Thick As Thieves тепер можна вільно брати й змінювати.",

@@ -54,7 +54,9 @@ class T(unittest.TestCase):
         self.assertEqual(build.check(d), [])
         d["items"][0]["news"] = "Коротко"
         d["items"][1]["context"] += " это"
-        self.assertEqual(len(build.check(d)), 2)
+        d["items"][2]["en"]["title"] = "Привіт"
+        d["items"][3]["art"] = "nope"
+        self.assertEqual(len(build.check(d)), 4)
 
     def test_notifies_once(self):
         env = {"TELEGRAM_BOT_TOKEN": "t", "SITE_URL": "https://s/"}

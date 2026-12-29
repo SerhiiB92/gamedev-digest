@@ -4,13 +4,27 @@
  "collected_until": "2026-12-29T19:40:49+00:00",
  "title": "Roblox судять, Paradox наказує любити ШІ, а Valve закручує гайки",
  "intro": "Індустрія мала б доїдати олів’є, але суди, Valve і керівництво Paradox вирішили інакше. Ось десять історій тижня, які варто знати перед новим роком.",
+ "en": {
+  "title": "Roblox gets sued, Paradox orders staff to love AI, and Valve tightens the screws",
+  "intro": "The industry was supposed to be finishing its holiday leftovers. The courts, Valve and Paradox management had other plans. Here are ten stories worth knowing before the new year."
+ },
  "items": [
   {
+   "art": "court",
    "tag": "Регулювання",
    "title": "Roblox заплатить Техасу 75 мільйонів, а на черзі позов від федералів",
+   "brief": "75 мільйонів Техасу, позов від FTC і нові правила для чатів.",
    "news": "За один тиждень Roblox отримав одразу два удари. Спершу Федеральна торгова комісія США (FTC) подала до суду на компанію та її CEO Девіда Базукі: мовляв, батькам обіцяли безпечну платформу, а чати наражали дітей на ризик. За кілька днів Roblox погодився виплатити Техасу 75 мільйонів доларів, щоб закрити схожу справу. Провини компанія не визнала.",
    "context": "Це не поодинокий випадок: у США проти Roblox подано вже понад 200 позовів через безпеку дітей. Базукі відповідає, що тиск на одну платформу лише виштовхне дітей туди, де захисту ще менше, і просить єдиних правил для всіх.",
    "impact": "За угодою з Техасом перевірку віку перед чатом проходитимуть усі користувачі, а дорослі не зможуть писати дітям до 16 років, якщо ті не додали їх у довірені друзі. Якщо інший штат виб’є більшу суму на одного юного гравця, Roblox доплатить різницю й Техасу. Кожному, хто робить гру з чатом і дитячою аудиторією, варто сприймати це як чернетку майбутніх вимог до себе.",
+   "en": {
+    "tag": "Regulation",
+    "title": "Roblox will pay Texas $75 million, and the feds are next in line",
+    "brief": "$75 million to Texas, an FTC lawsuit and new rules for chat.",
+    "news": "Roblox took two hits in one week. First the US Federal Trade Commission (FTC) sued the company and its CEO David Baszucki, saying parents were promised a safe platform while its chats put children at risk. A few days later Roblox agreed to pay Texas $75 million to close a similar case. The company did not admit any wrongdoing.",
+    "context": "This is far from a one-off: Roblox already faces more than 200 child safety lawsuits in the US. Baszucki argues that squeezing a single platform only pushes kids to places with even less protection, and he wants one set of rules for everyone.",
+    "impact": "Under the Texas deal every user will have to pass an age check before chatting, and adults won't be able to message kids under 16 unless they are Trusted Friends. If another state wins more money per young player, Roblox has to pay Texas the difference. Anyone making a game with chat and a young audience should read this as a draft of the rules coming their way."
+   },
    "source": {
     "name": "PocketGamer.biz",
     "url": "https://www.pocketgamer.biz/roblox-agrees-to-pay-texas-75m-to-settle-child-safety-lawsuit/"
@@ -21,11 +35,21 @@
    ]
   },
   {
+   "art": "event-off",
    "tag": "Steam",
    "title": "Замінити скасований Next Fest своїм фестивалем демок не вийде",
+   "brief": "Valve не прийматиме сторонні фестивалі демоверсій замість лютневого.",
    "news": "Valve оновила правила для сторонніх подій у Steam. Тепер фестиваль має бути чітко окресленим: конкретна тема, жанр або група гравців і мінімум перетинів з іншими подіями. Загальні фестивалі демоверсій під ці вимоги не підпадають, тож заявки на «народний Next Fest» у лютому відхилять.",
    "context": "Лютневий Steam Next Fest 2027 скасували, бо Valve не встигає перевіряти білди. Організатори одразу кинулися заповнювати порожнє місце власними подіями, але вони вперлися б у ту саму чергу. Сама Valve причин напливу не називає, а от журналісти підозрюють потік ігор, зроблених за допомогою ШІ.",
    "impact": "Якщо ваш реліз тримався на лютневому сплеску вішлистів, план треба переписувати вже зараз. Добре себе почуватимуть вузькі тематичні події, де ваша гра справді на своєму місці. І ще одне: показувати учасників розпродажів Steam буде алгоритмами, під смаки конкретного гравця, тому розмите позиціонування коштуватиме дорожче.",
+   "en": {
+    "tag": "Steam",
+    "title": "You can't replace the cancelled Next Fest with your own demo festival",
+    "brief": "Valve won't accept third-party demo events in place of the February one.",
+    "news": "Valve has updated its rules for third-party events on Steam. An event now has to be clearly defined: a specific theme, genre or group of players, with minimal overlap with other events. Broad demo festivals don't qualify, so bids to run a grassroots Next Fest in February will be turned down.",
+    "context": "The February 2027 Steam Next Fest was cancelled because Valve can't keep up with build reviews. Organisers rushed to fill the gap with their own events, but those would have hit the very same queue. Valve doesn't name the cause of the flood. Journalists suspect a wave of games made with AI.",
+    "impact": "If your release was counting on a February wishlist spike, it's time to rewrite the plan. Narrow themed events where your game truly belongs should do fine. One more thing: algorithms will decide which sale events each player sees, so vague positioning will cost you more."
+   },
    "source": {
     "name": "Game Developer",
     "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements"
@@ -36,11 +60,21 @@
    ]
   },
   {
+   "art": "robot-boss",
    "tag": "ШІ",
    "title": "У Paradox працівникам сказали, що відмовитися від ШІ вже не вийде",
+   "brief": "Керівництво назвало ШІ напрямом компанії, а не особистим вибором.",
    "news": "За даними видання Vertical Slice, керівництво Paradox Interactive на внутрішній зустрічі оголосило генеративний ШІ напрямом компанії, а не особистим вибором. У презентації перелічили, чого більше не терпітимуть: відмовлятися, відкладати або сподіватися, що ШІ якось сам зникне. Дехто з працівників тепер боїться лишитися без підвищення.",
    "context": "Paradox відома стратегіями на кшталт Crusader Kings, а ШІ в її іграх уже ставав приводом для публічних скандалів. Після публікації компанія визнала, що тон презентації був занадто агресивним, і пообіцяла командам свободу в тому, як пробувати нові інструменти. Але сам курс не змінила: ШІ мають використовувати всі, і план для цього теж потрібен.",
    "impact": "Досі студії здебільшого обережно казали, що дозволяють ШІ. Тут ідеться вже про обов’язок, і це інша розмова: як оцінювати роботу людини, яка чудово справляється без нього? Якщо підхід приживеться, питання про ШІ швидко переїде зі співбесід у річні оцінювання.",
+   "en": {
+    "tag": "AI",
+    "title": "Paradox tells staff that opting out of AI is no longer an option",
+    "brief": "Management calls AI a company direction, not a personal choice.",
+    "news": "According to Vertical Slice, Paradox Interactive leadership told an internal town hall that generative AI is a company direction and not a personal choice. The slides listed what will no longer be accepted: opting out, waiting it out or hoping AI goes away. Some employees now worry about missing out on promotions.",
+    "context": "Paradox is known for strategy games like Crusader Kings, and AI in its games has already caused a few public incidents. After the report the company admitted the tone was too aggressive and promised teams freedom in how they test the tools. The course itself hasn't changed: everyone is expected to use AI and have a plan for it.",
+    "impact": "Until now studios mostly said, carefully, that AI was allowed. This is about an obligation, and that is a different conversation: how do you rate someone who does great work without it? If the approach catches on, the AI question will move quickly from job interviews to annual reviews."
+   },
    "source": {
     "name": "Game Developer",
     "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development"
@@ -50,23 +84,44 @@
    ]
   },
   {
+   "art": "blocked",
    "tag": "Україна",
    "title": "Росія оголосила авторів Metro «небажаною організацією»",
+   "brief": "4A Games потрапила до реєстру слідом за авторами S.T.A.L.K.E.R.",
    "news": "Російська влада внесла 4A Games Limited, студію, що створила серію Metro, до реєстру «небажаних організацій». За даними «Медіазони», рішення генпрокуратура РФ ухвалила ще 17 грудня, а тепер запис з’явився на сайті мін’юсту.",
    "context": "4A Games у цьому списку не перша з ігрових компаній. Раніше туди потрапила GSC Game World, автори S.T.A.L.K.E.R. Тоді приводом назвали підтримку Збройних сил України на 17 мільйонів доларів, а саму гру звинуватили в просуванні «українських наративів».",
    "impact": "За російськими законами співпраця з «небажаною організацією» загрожує покаранням, тож ризикують насамперед люди в самій Росії, які мають зі студією справи. Для індустрії це ще один знак, що ігри там сприймають як політику, і українським командам варто закладати це в плани щодо партнерів і підрядників.",
+   "en": {
+    "tag": "Ukraine",
+    "title": "Russia declares the makers of Metro an “undesirable organisation”",
+    "brief": "4A Games joins the S.T.A.L.K.E.R. developers on the list.",
+    "news": "Russian authorities have added 4A Games Limited, the studio behind the Metro series, to their register of “undesirable organisations”. According to Mediazona, the prosecutor general's office made the decision on December 17, and the entry has now appeared on the justice ministry's website.",
+    "context": "4A Games isn't the first game company on the list. GSC Game World, the makers of S.T.A.L.K.E.R., got there earlier. Back then the stated reason was $17 million in support for the Ukrainian Armed Forces, and the game itself was accused of promoting “Ukrainian narratives”.",
+    "impact": "Under Russian law, working with an “undesirable organisation” can be punished, so the people most at risk are those inside Russia who deal with the studio. For the industry it is one more sign that games are treated as politics there, and Ukrainian teams should factor that into their choice of partners and contractors."
+   },
    "source": {
     "name": "GameDev DOU",
-    "url": "https://gamedev.dou.ua/news/4a-games-in-russia/"
+    "url": "https://gamedev.dou.ua/news/4a-games-in-russia/",
+    "lang": "uk"
    },
    "also": []
   },
   {
+   "art": "chart",
    "tag": "Ринок",
    "title": "2026-й у цифрах: 217 мільярдів доларів і GTA VI всюди, крім Японії",
+   "brief": "Скільки гравці витратили за рік і хто забрав найбільше.",
    "news": "GamesIndustry.biz підбив підсумки року. Гравці витратили на ігри 216,9 мільярда доларів, на 7,6% більше, ніж торік. Понад половину, 122,1 мільярда, забрав мобайл, а ПК і консолі йдуть майже врівень: 47,4 і 47,3 мільярда. GTA VI стала найпродаванішою грою року на ПК і консолях у світі.",
    "context": "Для звіту зібрали дані Newzoo, Sensor Tower, Circana, Famitsu та інших аналітиків. Є й несподіванки: у японській роздробі GTA VI лише восьма, а перше місце з величезним відривом посіла Tomodachi Life. У світовому топ-5 за кількістю копій поруч із гігантами опинилася Meccha Chameleon, вона ж лідер за копіями серед новинок Steam.",
    "impact": "Ринок росте, але гроші розподілені нерівно. З 3,7 мільярда гравців платять 1,65 мільярда, тобто менше половини. Для невеликих команд хороша новина в тому, що пробитися в топ поруч із GTA можна й без її бюджету. Погана: таких щасливчиків одиниці.",
+   "en": {
+    "tag": "Market",
+    "title": "2026 in numbers: $217 billion, and GTA VI on top everywhere but Japan",
+    "brief": "How much players spent this year and who took the biggest share.",
+    "news": "GamesIndustry.biz has summed up the year. Players spent $216.9 billion on games, 7.6% more than last year. Mobile took more than half of it, $122.1 billion, while PC and console are almost level at $47.4 and $47.3 billion. GTA VI was the best-selling PC and console game of the year worldwide.",
+    "context": "The report combines data from Newzoo, Sensor Tower, Circana, Famitsu and other analysts. There are surprises too: GTA VI is only eighth in Japanese retail, where Tomodachi Life leads by a huge margin. In the global top five by copies sold, Meccha Chameleon sits next to the giants, and it also leads this year's new Steam releases by copies.",
+    "impact": "The market is growing, but the money is spread unevenly. Of 3.7 billion players, 1.65 billion pay, which is less than half. The good news for small teams is that you can make the charts next to GTA without its budget. The bad news is that very few do."
+   },
    "source": {
     "name": "Game World Observer",
     "url": "https://gameworldobserver.com/2026/12/23/the-gaming-industry-in-2026-by-the-numbers-an-overview-by-gamesindustry"
@@ -76,11 +131,21 @@
    ]
   },
   {
+   "art": "layoffs",
    "tag": "Робота",
    "title": "За рік індустрія втратила майже 14 тисяч робочих місць",
+   "brief": "13 924 звільнення за 2026 рік і похмурий прогноз на наступний.",
    "news": "Амір Сатват, який роками рахує звільнення в геймдеві, підбив підсумок 2026-го: 13 924 скорочені посади та 67 закритих компаній. Його стартовий прогноз на 2027 рік ще похмуріший, 20 тисяч звільнень.",
    "context": "Рік тому Сатват очікував 9,5 тисячі, але прогноз довелося кілька разів підвищувати. Лише на Microsoft, за його підрахунками, припадає до 3200 скорочень. Загалом із 2022 року роботу втратили понад 57 тисяч людей. Близько двох третин скорочених цього року працювали в Північній Америці.",
    "impact": "Це оцінка одного дослідника, а не офіційна статистика, і торішній його прогноз виявився заниженим. Проте напрямок зрозумілий: конкуренція за вакансії лишиться високою, а досвідчених людей на ринку побільшає. Тим, хто зараз шукає роботу, варто закладати на пошук більше часу.",
+   "en": {
+    "tag": "Jobs",
+    "title": "The industry lost almost 14,000 jobs in a year",
+    "brief": "13,924 layoffs in 2026 and a grim forecast for next year.",
+    "news": "Amir Satvat, who has been tracking games industry layoffs for years, has closed the books on 2026: 13,924 jobs cut and 67 companies shut down. His starting forecast for 2027 is even gloomier, at 20,000 layoffs.",
+    "context": "A year ago Satvat expected 9,500 cuts, then had to raise the estimate several times. By his count Microsoft alone accounts for up to 3,200 of them. In total more than 57,000 people have lost their jobs since 2022. About two thirds of those laid off this year worked in North America.",
+    "impact": "This is one researcher's estimate, not official statistics, and last year's forecast turned out too low. The direction is clear, though: competition for openings will stay fierce, with more experienced people on the market. If you are looking for work now, plan for a longer search."
+   },
    "source": {
     "name": "GamesBeat",
     "url": "https://gamesbeat.com/gaming-layoffs-could-hit-20000-in-2027-amir-satvat/"
@@ -88,11 +153,21 @@
    "also": []
   },
   {
+   "art": "clone",
    "tag": "Інді",
    "title": "Стример xQc пограв у демку, а потім попросив ШІ зробити таку саму гру",
+   "brief": "Соло-розробник ще не встиг випустити гру, а її вже повторили на стримі.",
    "news": "Популярний стример xQc на прохання чату згенерував за допомогою нової моделі Claude гру, схожу на Basement To The Sky, симулятор будівництва ракет, який ще навіть не вийшов. Демоверсію оригіналу він раніше проходив на стримі. Випускати клон xQc не планує, але автора це не дуже заспокоїло.",
    "context": "Над грою понад рік працює одна людина, і до релізу лишилося зовсім трохи. Розробник попросив хоча б згадати оригінал, але на момент публікації відповіді на лист не отримав. Найбільше він боїться не самого стримера, а його аудиторії: ідею побачила величезна кількість людей, і хтось може випустити копію першим.",
    "impact": "Демка досі лишається одним із найкращих способів зібрати вішлисти, але тепер вона ще й готове технічне завдання для клонувальників. Історія підштовхує скорочувати час між демо та релізом і робити ставку на те, що складно скопіювати за вечір: стиль, глибину систем, спільноту.",
+   "en": {
+    "tag": "Indie",
+    "title": "Streamer xQc played a demo, then asked AI to make the same game",
+    "brief": "A solo dev hasn't even launched yet, and the game was recreated on stream.",
+    "news": "At his chat's request, popular streamer xQc used a new Claude model to generate a game similar to Basement To The Sky, a rocket-building sim that isn't even out yet. He had played the original's demo on stream earlier. xQc doesn't plan to release the clone, but that was little comfort to its author.",
+    "context": "One person has been working on the game for more than a year, and launch is just around the corner. The developer asked for at least a mention of the original but had received no reply when the story was published. The bigger fear isn't the streamer but his audience: a huge number of people saw the idea, and someone could ship a copy first.",
+    "impact": "A demo is still one of the best ways to gather wishlists, but now it also works as a ready-made brief for cloners. The story is a nudge to shorten the gap between demo and release, and to lean on what is hard to copy in one evening: style, deep systems and community."
+   },
    "source": {
     "name": "Aftermath",
     "url": "https://aftermath.site/xqc-copies-game-ai-vibecoding-twitch-kick/"
@@ -100,11 +175,21 @@
    "also": []
   },
   {
+   "art": "console-money",
    "tag": "Консолі",
    "title": "Sony не мусить ділитися поверненими митами з покупцями PS5",
+   "brief": "Суд став на бік компанії, а PS5 так і не подешевшала.",
    "news": "Суддя в Каліфорнії відхилив позов покупців, які вимагали частину грошей, що їх Sony отримає назад після скасування американських мит. Логіка позивачів була проста: PS5 подорожчала, мита визнали незаконними, то поверніть нам різницю. Суд із цим не погодився.",
    "context": "Sony очікує повернути приблизно 500 мільйонів доларів. Базова PS5 у США за рік подорожчала з 500 до 650 доларів. Схожий позов проти Microsoft позивач відкликав сам, а справа проти Nintendo ще триває. На цьому тлі виділяється Panic: виробник Playdate повертає різницю тим, хто купував у нього напряму.",
    "impact": "Рішення послаблює позиції позивачів і у справі Nintendo, хоча крапку ставити рано: проти Sony дозволили подати виправлений позов. Для гравців висновок сумніший. Навіть якщо причина подорожчання зникла, повертати стару ціну ніхто не зобов’язаний.",
+   "en": {
+    "tag": "Consoles",
+    "title": "Sony doesn't have to share its tariff refunds with PS5 buyers",
+    "brief": "The court sided with the company, and the PS5 is no cheaper.",
+    "news": "A judge in California has dismissed a lawsuit from buyers who wanted a share of the money Sony will get back after US tariffs were struck down. Their logic was simple: the PS5 got more expensive, the tariffs were ruled illegal, so give us the difference. The court disagreed.",
+    "context": "Sony expects to recover about $500 million. The standard PS5 went from $500 to $650 in the US within a year. The plaintiff in a similar case against Microsoft withdrew it, while the one against Nintendo is still going. Panic stands out here: the maker of Playdate is refunding the difference to people who bought from it directly.",
+    "impact": "The ruling weakens the plaintiffs' position in the Nintendo case too, though it's too early to call it over: the Sony plaintiffs may file an amended complaint. For players the takeaway is less cheerful. Even when the reason for a price hike disappears, nobody has to bring the old price back."
+   },
    "source": {
     "name": "Game Developer",
     "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers"
@@ -115,11 +200,21 @@
    ]
   },
   {
+   "art": "shares",
    "tag": "Рушії",
    "title": "Найбільший акціонер Unity продав акцій на 207 мільйонів доларів",
+   "brief": "Silver Lake продав чотири мільйони акцій, але великий пакет залишив.",
    "news": "Інвестфонд Silver Lake продав чотири мільйони акцій Unity по 51,75 долара. Це помітна сума, але не втеча: у фонду лишається великий пакет. Навесні він володів приблизно 34,7 мільйона акцій.",
    "context": "Silver Lake вклав у Unity 400 мільйонів ще 2017 року, а голова ради директорів Unity Джим Вайтгерст є старшим партнером фонду. Нещодавно писали, що Silver Lake разом із саудівським фондом PIF обговорював купівлю всієї компанії приблизно за 25 мільярдів доларів.",
    "impact": "Для тих, хто робить ігри на Unity, завтра нічого не зміниться. Але питання, хто володітиме рушієм за рік, стає дедалі цікавішим. Після історії з Runtime Fee розробники добре пам’ятають, що рішення власників доволі швидко долітають до їхніх бюджетів.",
+   "en": {
+    "tag": "Engines",
+    "title": "Unity's biggest shareholder sells $207 million in stock",
+    "brief": "Silver Lake sold four million shares but kept a large stake.",
+    "news": "Investment firm Silver Lake has sold four million Unity shares at $51.75 each. It's a notable sum, but hardly an escape: the firm keeps a large stake. In the spring it held about 34.7 million shares.",
+    "context": "Silver Lake put $400 million into Unity back in 2017, and Unity chairman Jim Whitehurst is a senior partner at the firm. Recent reports said Silver Lake and Saudi Arabia's PIF had discussed buying the whole company for around $25 billion.",
+    "impact": "If you make games in Unity, nothing changes tomorrow. But the question of who will own the engine a year from now keeps getting more interesting. After the Runtime Fee saga, developers remember well how quickly owners' decisions reach their budgets."
+   },
    "source": {
     "name": "PocketGamer.biz",
     "url": "https://www.pocketgamer.biz/silver-lake-sells-207m-shares-in-unity/"
@@ -129,11 +224,21 @@
    ]
   },
   {
+   "art": "open-code",
    "tag": "Відкритий код",
    "title": "Гра не злетіла, тож її код віддали всім охочим",
+   "brief": "Код і асети Thick As Thieves тепер можна вільно брати й змінювати.",
    "news": "OtherSide Entertainment виклала на GitHub код і асети стелс-екшену Thick As Thieves. Код вийшов під ліцензією MIT, асети під CC BY 4.0. Тобто їх можна використовувати й змінювати, головне вказати авторство.",
    "context": "Гра вийшла в травні й зустріли її прохолодно. Після релізу студія провела дві хвилі звільнень, і до липня в ній лишилося менш як десять людей. Відкрита версія трохи відрізняється від тієї, що у Steam: частину сторонніх матеріалів довелося прибрати або замінити.",
    "impact": "Зазвичай такі проєкти просто зникають разом із серверами та жорсткими дисками. А тут і студентам, і інді-командам дістався рідкісний подарунок: можна зазирнути під капот справжньої комерційної гри й навіть забрати щось собі.",
+   "en": {
+    "tag": "Open source",
+    "title": "The game flopped, so its code now belongs to everyone",
+    "brief": "The code and assets of Thick As Thieves are free to use and change.",
+    "news": "OtherSide Entertainment has put the code and assets of its stealth action game Thick As Thieves on GitHub. The code is under the MIT license and the assets under CC BY 4.0. In other words, you can use and change them as long as you give credit.",
+    "context": "The game came out in May to a cool reception. The studio went through two rounds of layoffs after launch, and by July fewer than ten people were left. The open version differs slightly from the one on Steam, because some third-party materials had to be removed or replaced.",
+    "impact": "Projects like this usually vanish along with their servers and hard drives. Here students and indie teams get a rare gift: a look under the hood of a real commercial game, and permission to take parts of it home."
+   },
    "source": {
     "name": "Game World Observer",
     "url": "https://gameworldobserver.com/2026/12/25/the-creators-of-the-failed-thick-as-thieves-have-released-the-games-source-code"

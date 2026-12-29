@@ -31,7 +31,7 @@ jobs:
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SUBSCRIBERS_KEY: ${{ secrets.SUBSCRIBERS_KEY }}
       - name: Remember what was announced
         run: |
           git config user.name "digest-bot"

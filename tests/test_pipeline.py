@@ -1,9 +1,9 @@
-import json, os, pathlib, sys, unittest
+import os, pathlib, sys, tempfile, unittest
 from datetime import timedelta
 from unittest import mock
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "scripts"))
-import build, candidates, collect, common, notify
+import build, candidates, collect, common, notify, subscribers
 
 RSS = b"""\n<?xml version="1.0"?><rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
 <item><title>Roblox settles with Texas &amp;amp; pays $75M</title><link>https://a.com/x?utm=1</link>
@@ -57,15 +57,30 @@ class T(unittest.TestCase):
         self.assertEqual(len(build.check(d)), 2)
 
     def test_notifies_once(self):
-        env = {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHAT_ID": "1,@c", "SITE_URL": "https://s/"}
+        env = {"TELEGRAM_BOT_TOKEN": "t", "SITE_URL": "https://s/"}
         saved = {}
         with mock.patch.dict(os.environ, env), mock.patch.object(notify, "wait_live", return_value=True), \
-             mock.patch.object(notify, "send", return_value=None) as send, \
+             mock.patch.object(notify.tg, "send", return_value=({}, None, 200)) as send, \
+             mock.patch.object(notify.tg, "load_subs", return_value={1, 2}), \
              mock.patch.object(notify, "save", side_effect=lambda p, o: saved.update(o)), \
              mock.patch.object(notify, "load", side_effect=lambda *a: dict(saved)):
             notify.main(); notify.main()
         self.assertEqual(send.call_count, 2)
-        self.assertIn("https://s/" + common.digests()[0]["date"] + "/", send.call_args[0][2])
+        self.assertIn("https://s/" + common.digests()[0]["date"] + "/", send.call_args[0][1])
+
+    def test_subscribe_unsubscribe_and_encrypted_store(self):
+        msg = lambda i, t: {"message": {"chat": {"id": i}, "text": t}}
+        subs, tg = {5}, subscribers.tg
+        with mock.patch.dict(os.environ, {"SITE_URL": "https://s/", "TELEGRAM_BOT_TOKEN": "k1"}), \
+             tempfile.TemporaryDirectory() as d, mock.patch.object(tg, "STORE", pathlib.Path(d) / "s.enc"):
+            r = subscribers.apply([msg(1, "/start"), msg(2, "/start abc"), msg(1, "/stop"), msg(3, "привіт"), {"message": {"chat": {"id": 4}}},
+                {"my_chat_member": {"chat": {"id": 5}, "new_chat_member": {"status": "kicked"}}}], subs)
+            self.assertEqual((subs, len(r)), ({2}, 3))
+            tg.save_subs({123456789})
+            self.assertNotIn(b"123456789", tg.STORE.read_bytes())
+            self.assertEqual(tg.load_subs(), {123456789})
+            os.environ["TELEGRAM_BOT_TOKEN"] = "k2"
+            self.assertRaises(SystemExit, tg.load_subs)
 
 
 if __name__ == "__main__":

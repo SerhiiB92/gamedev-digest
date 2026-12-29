@@ -76,8 +76,8 @@ def parse_html(raw, src):
     text, out, seen = raw.decode("utf-8", "replace"), [], set()
     for m in re.finditer(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', text, re.S):
         url = norm_url(urljoin(src["url"], m[1]))
-        title = clean(m[2], 300)
-        if not re.search(src["link_pattern"] + "$", url) or url in seen:
+        title = re.sub(r"^\d+ (?=[A-Z])", "", clean(m[2], 300))  # numbered "trending" lists
+        if not re.search(src["link_pattern"] + "$", url) or url in seen or url.endswith("/category"):
             continue
         if len(title) < 15:
             title = url.rsplit("/", 1)[-1].replace("-", " ").capitalize()

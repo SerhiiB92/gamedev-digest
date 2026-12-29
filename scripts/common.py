@@ -1,4 +1,4 @@
-import json, pathlib
+import json, os, pathlib
 from datetime import datetime, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -32,3 +32,10 @@ def digests():
 
 def norm_url(u):
     return u.split("#")[0].split("?")[0].rstrip("/").replace("http://", "https://")
+
+
+def site_url():
+    if os.environ.get("SITE_URL"):
+        return os.environ["SITE_URL"].rstrip("/")
+    owner, _, repo = os.environ.get("GITHUB_REPOSITORY", "").partition("/")
+    return f"https://{owner.lower()}.github.io/{repo}"

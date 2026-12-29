@@ -1,9 +1,9 @@
 """Tells every subscriber of the bot about the newest issue, once."""
-import os, sys, time, urllib.error, urllib.request
+import sys, time, urllib.error, urllib.request
 from html import escape
 
 import telegram as tg
-from common import NOTIFIED, digests, load, now, save
+from common import NOTIFIED, digests, load, now, save, site_url
 
 
 def message(d, url):
@@ -37,7 +37,7 @@ def main():
     subs = tg.load_subs()
     if not subs:
         return print("::warning::nobody has subscribed yet, notification skipped")
-    url = f"{os.environ['SITE_URL'].rstrip('/')}/{d['date']}/"
+    url = f"{site_url()}/{d['date']}/"
     if not wait_live(url):
         sys.exit(f"page is not live yet: {url}")
     sent, real = 0, []

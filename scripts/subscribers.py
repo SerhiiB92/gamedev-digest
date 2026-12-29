@@ -3,17 +3,17 @@
 `sync` answers people and saves the list; `ack` runs after the list is pushed,
 so a failed push makes Telegram deliver the same messages again.
 """
-import json, os, sys
+import json, sys
 
 import telegram as tg
-from common import ROOT, digests
+from common import ROOT, digests, site_url
 
 PENDING = ROOT / "_site_pending.json"
 
 
 def welcome():
     ds = digests()
-    link = f"{os.environ['SITE_URL'].rstrip('/')}/"
+    link = f"{site_url()}/"
     last = f"\n\nСвіжий випуск уже чекає: {link}" if ds else ""
     return "Привіт! 🎮 Щовівторка надсилатиму посилання на свіжий дайджест новин геймдеву. Відписатися можна командою /stop." + last
 

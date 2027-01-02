@@ -1,5 +1,5 @@
 {
- "collected_at": "2027-01-01T12:44:25+00:00",
+ "collected_at": "2027-01-02T11:25:15+00:00",
  "sources": {
   "GamesIndustry.biz": {
    "items": 100,
@@ -14,7 +14,7 @@
    "error": null
   },
   "GameDev DOU": {
-   "items": 6,
+   "items": 5,
    "error": null
   },
   "PocketGamer.biz": {
@@ -54,8 +54,8 @@
    "error": null
   },
   "GameFromScratch": {
-   "items": 10,
-   "error": null
+   "items": 0,
+   "error": "ParseError: mismatched tag: line 93, column 2"
   },
   "Unreal Engine": {
    "items": 0,
